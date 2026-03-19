@@ -1,0 +1,13 @@
+touch .gitignore
+```
+
+Luego edítalo con tu editor favorito y agrega los archivos/carpetas a ignorar.
+
+**Ejemplo básico para un proyecto Node.js:**
+```
+node_modules/
+.env
+.env.local
+dist/
+.DS_Store
+*.log
